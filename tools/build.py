@@ -3,6 +3,8 @@ import html, os, shutil
 
 CDN = "https://cdn.shopify.com/s/files/1/0689/4695/2354/files/"  # DemoPadel Shopify file storage
 def img(name, w=1200):
+    if name.startswith("assets/"):  # local image in this repo
+        return name
     return f"{CDN}{name}&width={w}" if "?" in name else f"{CDN}{name}?width={w}"
 
 DEMOPADEL = "https://demopadel.au/products/"
@@ -14,10 +16,8 @@ PRODUCTS = [
     {
         "slug": "rulo-pro-overgrips", "file": "overgrips.html", "title": "Rulo Pro Overgrips", "tag": "Overgrip",
         "card_price": "$16.99",
-        "images": [("RULOProOvergripPackaging.png?v=1793702198", "Rulo Pro Overgrips 3-pack"),
-                   ("rulo-site-overgrip-pack.png?v=1793702910", "Rulo Pro Overgrip pack front"),
-                   ("Screenshot_2026-10-03_at_12.37.55_pm.png?v=1793702198", "Rulo Pro Overgrips"),
-                   ("rulo-site-cardboard.png?v=1793702910", "Rulo overgrip packaging")],
+        "images": [("assets/products/rulo-pro-overgrip-front.jpg", "Rulo Pro Overgrip 3-pack, front of pack"),
+                   ("assets/products/rulo-pro-overgrip-back.jpg", "Rulo Pro Overgrip 3-pack, back of pack")],
         "variants": [("1 × 3-pack (3 grips)", "$16.99", "50804496826530")],
         "box": "12 × 3-packs (36 grips)",
         "chips": [("0.6mm thin", True), ("Tacky", False), ("Tack that holds", False)],
@@ -37,8 +37,8 @@ PRODUCTS = [
     {
         "slug": "rulo-edge-lite", "file": "edge-lite.html", "title": "Rulo Edge Lite TPU", "tag": "Edge tape · TPU",
         "card_price": "$9.99",
-        "images": [("RULOEdgeLiteWhiteBlisterPack.png?v=1793702202", "Rulo Edge Lite TPU pack"),
-                   ("rulo-site-edge-lite-studio.png?v=1793702912", "Rulo Edge Lite TPU packaging studio shot")],
+        "images": [("assets/products/rulo-edge-lite-tpu-front.jpg", "Rulo Edge Lite TPU, front of pack"),
+                   ("assets/products/rulo-edge-lite-tpu-back.jpg", "Rulo Edge Lite TPU, back of pack")],
         "variants": [("Single pack", "$9.99", "50804496892066")],
         "box": "12 packs",
         "chips": [("TPU", True), ("Translucent", False), ("Frame protection", False)],
@@ -52,7 +52,8 @@ PRODUCTS = [
     {
         "slug": "rulo-edge-carbon", "file": "edge-carbon.html", "title": "Rulo Edge Lite Carbon", "tag": "Edge tape · 3K carbon",
         "card_price": "$14.99",
-        "images": [("RuloEdgeLiteCarbonProtectorPack.png?v=1793702204", "Rulo Edge Lite Carbon pack"),
+        "images": [("assets/products/rulo-edge-lite-carbon-front.jpg", "Rulo Edge Lite Carbon, front of pack"),
+                   ("assets/products/rulo-edge-lite-carbon-back.jpg", "Rulo Edge Lite Carbon, back of pack"),
                    ("Neon_Racket_Edge_Macro.png?v=1793702204", "Rulo Edge Lite Carbon on a racket edge"),
                    ("RULO_Edge_Lite_Carbon_Racket_Close-Up.png?v=1793702203", "Rulo Edge Lite Carbon racket close-up"),
                    ("RULO_Edge_Lite_Carbon_Protector.png?v=1793702204", "Rulo Edge Lite Carbon protector")],
