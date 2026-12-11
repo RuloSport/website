@@ -7,18 +7,18 @@ def img(name, w=1200):
 
 DEMOPADEL = "https://demopadel.au/products/"
 COMING_SOON = True  # set to False once the products are live on DemoPadel
-SHOW_PRICES = False  # set to True to show retail prices again
+SHOW_PRICES = True  # set to True to show retail prices again
 YEAR = "2026"
 
 PRODUCTS = [
     {
         "slug": "rulo-pro-overgrips", "file": "overgrips.html", "title": "Rulo Pro Overgrips", "tag": "Overgrip",
-        "card_price": "From $22.00",
+        "card_price": "$16.99",
         "images": [("RULOProOvergripPackaging.png?v=1793702198", "Rulo Pro Overgrips 3-pack"),
                    ("rulo-site-overgrip-pack.png?v=1793702910", "Rulo Pro Overgrip pack front"),
                    ("Screenshot_2026-10-03_at_12.37.55_pm.png?v=1793702198", "Rulo Pro Overgrips"),
                    ("rulo-site-cardboard.png?v=1793702910", "Rulo overgrip packaging")],
-        "variants": [("1 × 3-pack (3 grips)", "$22.00", "50804496826530")],
+        "variants": [("1 × 3-pack (3 grips)", "$16.99", "50804496826530")],
         "box": "12 × 3-packs (36 grips)",
         "chips": [("0.6mm thin", True), ("Tacky", False), ("Tack that holds", False)],
         "desc": """<p>Tested by players and coaches. Rulo Pro Overgrips are built for players who want a locked-in feel without adding bulk to the handle.</p>
@@ -36,10 +36,10 @@ PRODUCTS = [
     },
     {
         "slug": "rulo-edge-lite", "file": "edge-lite.html", "title": "Rulo Edge Lite TPU", "tag": "Edge tape · TPU",
-        "card_price": "$11.99",
+        "card_price": "$9.99",
         "images": [("RULOEdgeLiteWhiteBlisterPack.png?v=1793702202", "Rulo Edge Lite TPU pack"),
                    ("rulo-site-edge-lite-studio.png?v=1793702912", "Rulo Edge Lite TPU packaging studio shot")],
-        "variants": [("Single pack", "$11.99", "50804496892066")],
+        "variants": [("Single pack", "$9.99", "50804496892066")],
         "box": "12 packs",
         "chips": [("TPU", True), ("Translucent", False), ("Frame protection", False)],
         "desc": """<p>Translucent TPU protection tape for the frame of your padel racket. Rulo Edge Lite TPU helps protect against scuffs and wall and floor contact while keeping your racket's design visible.</p>""",
@@ -51,12 +51,12 @@ PRODUCTS = [
     },
     {
         "slug": "rulo-edge-carbon", "file": "edge-carbon.html", "title": "Rulo Edge Lite Carbon", "tag": "Edge tape · 3K carbon",
-        "card_price": "$19.99",
+        "card_price": "$14.99",
         "images": [("RuloEdgeLiteCarbonProtectorPack.png?v=1793702204", "Rulo Edge Lite Carbon pack"),
                    ("Neon_Racket_Edge_Macro.png?v=1793702204", "Rulo Edge Lite Carbon on a racket edge"),
                    ("RULO_Edge_Lite_Carbon_Racket_Close-Up.png?v=1793702203", "Rulo Edge Lite Carbon racket close-up"),
                    ("RULO_Edge_Lite_Carbon_Protector.png?v=1793702204", "Rulo Edge Lite Carbon protector")],
-        "variants": [("Single pack", "$19.99", "50804496924834")],
+        "variants": [("Single pack", "$14.99", "50804496924834")],
         "box": "12 packs",
         "chips": [("3K carbon", True), ("Black finish", False), ("Frame protection", False)],
         "desc": """<p>Premium 3K carbon protection tape for the frame of your padel racket. A black carbon-weave finish that protects against scuffs and wall and floor contact.</p>""",
