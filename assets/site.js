@@ -101,3 +101,11 @@ document.querySelectorAll("input[data-per-box]").forEach((input) => {
   input.addEventListener("input", update);
   update();
 });
+
+// Hero video: mobile poster on small screens; respect reduced motion
+(function () {
+  var v = document.querySelector('.hero-video');
+  if (!v) return;
+  if (window.matchMedia('(max-width: 700px)').matches) v.poster = 'assets/hero-mobile.jpg';
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); }
+})();

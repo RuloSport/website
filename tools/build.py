@@ -145,7 +145,10 @@ WHOLESALE_CTA = """<section class="band-dark"><div class="wrap stack">
 def build_index():
     cards = "".join(card(p) for p in PRODUCTS)
     body = f"""<section class="hero">
-  <div class="hero-media"><img src="{img('rulo-site-hero.png?v=1793702912', 1800)}" alt="Rulo edge tape on a padel racket" width="1672" height="941"></div>
+  <div class="hero-media"><video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/hero-desktop.jpg" aria-label="Rulo Pro Overgrips and Edge Lite packs, edge tape and grip close-ups">
+    <source src="assets/hero-mobile.mp4" type="video/mp4" media="(max-width: 700px)">
+    <source src="assets/hero-desktop.mp4" type="video/mp4">
+  </video></div>
   <div class="wrap"><div class="hero-content">
     <span class="eyebrow">Padel grips &amp; frame protection</span>
     <h1>Protect <span class="bar">|</span> Play <span class="bar">|</span> Perform</h1>
