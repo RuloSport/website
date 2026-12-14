@@ -220,3 +220,11 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .qty-table td.qty-total { font-weight: 700; white-space: nowrap; }
 .qty-table small.muted { color: var(--muted); font-size: 12px; }
 @media (max-width: 600px) { .qty-table th, .qty-table td { padding: 8px; } .qty-table input { width: 56px; } .qty-table td.qty-total { white-space: normal; font-size: 13px; } }
+/* Desktop banner: text block centre-left, clear of the products on the right */
+@media (min-width: 901px) {
+  .hero { justify-content: center; }
+  .hero > .wrap { max-width: none; margin: 0; padding-left: clamp(32px, 6vw, 112px); padding-right: 0; }
+  .hero-content { padding-block: 72px; max-width: min(42vw, 600px); }
+  .hero h1 { font-size: clamp(40px, 4.4vw, 66px); }
+  .hero p { font-size: 17px; max-width: 440px; }
+}
