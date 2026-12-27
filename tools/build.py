@@ -212,7 +212,7 @@ def build_product(p):
   <div class="pdp-info">
     <span class="eyebrow">{p['tag']}</span>
     <h1>{p['title']}</h1>
-    {f'<p class="price" data-price>{v0[1]} <small>AUD inc GST</small></p>' if SHOW_PRICES else ""}
+    {f'<p class="price" data-price>{v0[1]} <small>AUD</small></p>' if SHOW_PRICES else ""}
     <div class="chips">{chips}</div>
     {variants}
     <div class="btn-row">
@@ -280,6 +280,8 @@ def build_faq():
     {q("Do you sell to clubs and coaches?", 'Yes. See our <a href="wholesale.html">Wholesale</a> page or <a href="wholesale.html#order">start an order</a>.')}
     {q("How does wholesale packing work?", 'Wholesale is ordered in display boxes of 12 retail packs. A box of Rulo Pro Overgrips holds <strong>12 × 3-packs (36 grips)</strong>. A box of Edge Lite TPU or Edge Lite Carbon holds 12 packs.')}
     {q("Is there a minimum wholesale order?", 'Yes. The minimum is <strong>2 boxes of each product you order</strong> (24 packs). You can order one product or mix all three.')}
+    {q("How do I get wholesale prices?", 'Email <a href="mailto:sales@rulosport.com">sales@rulosport.com</a> or use the button on our <a href="wholesale.html">Wholesale</a> page and we will send you the price list and order form.')}
+    {q("How much is wholesale freight?", 'Freight is free on wholesale orders of $250 or more, and $20 below that. For WA and NT it is free on orders of $350 or more, and $35 below that.')}
   </div></section>
   <div class="cta-box"><h3>Still have a question?</h3><p>We're happy to help.</p><a class="btn btn-primary" href="contact.html">Contact us</a></div>
 </div></div>"""
@@ -297,7 +299,8 @@ def build_wholesale():
     body = f"""<div class="wrap">
 <div class="page-head"><span class="eyebrow">Clubs · Coaches · Retailers</span><h1>Wholesale</h1>
 <p class="lede">Stock Rulo in your pro shop, kit out your academy, or add padel accessories to your range.</p>
-<p>We supply Rulo Pro Overgrips, Rulo Edge Lite TPU and Rulo Edge Lite Carbon at wholesale pricing.</p></div>
+<p>We supply Rulo Pro Overgrips, Rulo Edge Lite TPU and Rulo Edge Lite Carbon at wholesale pricing.</p>
+<div class="btn-row"><a class="btn btn-primary" href="mailto:sales@rulosport.com?subject=Wholesale%20price%20list%20request&amp;body=Hi%20Rulo%2C%0A%0APlease%20send%20me%20your%20wholesale%20price%20list%20and%20order%20form.%0A%0ABusiness%20name%3A%0AContact%20name%3A%0APhone%3A%0ASuburb%20and%20state%3A%0A">Request the price list</a><a class="btn btn-secondary" href="#order">Start an order</a></div></div>
 <div class="page-body">
   <section><h2>Who it's for</h2><div class="tiles">
     <div class="tile"><h4>Clubs &amp; pro shops</h4><p>Grips and edge tape your members will reach for at the counter.</p></div>
@@ -311,8 +314,12 @@ def build_wholesale():
   </div><p style="margin-top:14px"><strong>Minimum order: 2 boxes of each product you order.</strong> Boxes double as counter displays.</p></section>
   <section><h2>How it works</h2><div class="steps">
     <div class="step"><h4>Send your order</h4><p>Order in display boxes of 12 packs. Minimum 2 boxes of each product you order.</p></div>
-    <div class="step"><h4>Get your invoice</h4><p>We confirm wholesale pricing and send you an invoice.</p></div>
+    <div class="step"><h4>Get your invoice</h4><p>We confirm wholesale pricing and any freight, then send you an invoice.</p></div>
     <div class="step"><h4>Pay &amp; dispatch</h4><p>Orders are paid 100% upfront and dispatched once payment is received.</p></div>
+  </div></section>
+  <section id="freight"><h2>Freight</h2><div class="tiles">
+    <div class="tile"><h4>VIC, NSW, QLD, SA, TAS &amp; ACT</h4><p><strong>Free on orders of $250 or more.</strong> $20 on smaller orders.</p></div>
+    <div class="tile"><h4>WA &amp; NT</h4><p><strong>Free on orders of $350 or more.</strong> $35 on smaller orders.</p></div>
   </div></section>
   <section id="order"><h2>Wholesale order form</h2>
   <form class="form" data-rulo-form data-needs-qty data-moq="2" data-subject="Wholesale order" data-success="Thanks, your order request is in. We'll confirm pricing and send an invoice within one business day.">
