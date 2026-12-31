@@ -106,6 +106,6 @@ document.querySelectorAll("input[data-per-box]").forEach((input) => {
 (function () {
   var v = document.querySelector('.hero-video');
   if (!v) return;
-  if (window.matchMedia('(max-width: 700px)').matches) v.poster = 'assets/hero-mobile.jpg';
+  if (window.matchMedia('(max-width: 700px)').matches) v.poster = 'assets/hero2-mobile.jpg';
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); }
 })();
